@@ -1,0 +1,50 @@
+# Build outputs and compiler caches
+/build/
+/dist/
+/.build/
+/DerivedData/
+/ModuleCache.noindex/
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.dSYM/
+*.o
+
+# Installers, archives and local signing material
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.xcconfig.local
+
+# macOS and editor metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.xcuserstate
+xcuserdata/
+*.swp
+*.swo
+*~
+
+# Local design explorations, QA notes and scratch work
+/LogoOptions/
+/button-preview.png
+/VALIDATION.md
+/work/
+/tmp/
+*.log
